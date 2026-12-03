@@ -1,0 +1,21 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: 'DM Sans', system-ui, sans-serif; color: var(--gb-ui-text); background: var(--gb-ui-background); -webkit-font-smoothing: antialiased; }
+h1, p { margin: 0; }
+:focus-visible { outline: 3px solid var(--gb-core-yellow-500); outline-offset: 3px; border-radius: 4px; }
+
+.gate { position: fixed; inset: 0; z-index: 99999; background: var(--gb-ui-background); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.gate[hidden] { display: none; }
+.gate__form { width: 100%; max-width: 360px; text-align: center; }
+.gate__wordmark { font-family: Merriweather, Georgia, serif; font-weight: 900; font-size: 28px; color: var(--gb-ui-brand); margin-bottom: 28px; }
+.gate__title { font-family: Merriweather, Georgia, serif; font-weight: 700; font-size: 24px; line-height: 1.25; color: var(--gb-core-navy-900); margin-bottom: 8px; }
+.gate__sub { font-size: 15px; line-height: 1.5; color: var(--gb-ui-subtle); margin-bottom: 24px; }
+.gate__input { width: 100%; font: inherit; font-size: 16px; padding: 13px 16px; border: 1px solid var(--gb-core-navy-100); border-radius: 12px; color: var(--gb-core-navy-900); background: var(--gb-ui-white); -webkit-text-security: disc; text-security: disc; }
+.gate__err { min-height: 20px; font-size: 14px; color: var(--gb-ui-danger-emphasis); margin-top: 10px; visibility: hidden; }
+.gate__err.is-visible { visibility: visible; }
+.gate__btn { width: 100%; margin-top: 14px; background: var(--gb-ui-brand); color: var(--gb-ui-white); font: inherit; font-size: 16px; font-weight: 600; padding: 14px 22px; border: 0; border-radius: 999px; cursor: pointer; }
+.gate__btn:hover { background: var(--gb-core-navy-600); }
+
+.app { max-width: 720px; margin: 0 auto; padding: 120px 24px; }
+.app__eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gb-ui-subtle); }
+.app__title { font-family: Merriweather, Georgia, serif; font-weight: 900; font-size: 56px; color: var(--gb-core-navy-900); margin: 8px 0 16px; }
+.app__lede { font-size: 18px; line-height: 1.6; color: var(--gb-ui-subtle); }

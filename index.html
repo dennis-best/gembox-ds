@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gembox Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./config/gembox-tokens.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- PASSWORD GATE: client-side only. Keeps the site out of casual view; not real security. -->
+  <div id="gate" class="gate" hidden>
+    <form id="gate-form" class="gate__form">
+      <p class="gate__wordmark">Gembox</p>
+      <h1 class="gate__title">This site is password protected</h1>
+      <p class="gate__sub">Enter the password to continue.</p>
+      <input id="gate-input" class="gate__input" type="text" readonly name="gate-x7" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore data-form-type="other" aria-label="Password" placeholder="Password">
+      <p id="gate-err" class="gate__err" role="alert">Incorrect password. Try again.</p>
+      <button type="submit" class="gate__btn">Enter</button>
+    </form>
+  </div>
+
+  <main id="app" class="app">
+    <p class="app__eyebrow">Design System</p>
+    <h1 class="app__title">Gembox</h1>
+    <p class="app__lede">Living documentation, code-backed components, and a wireframe kit. Coming soon.</p>
+  </main>
+
+  <script src="./gate.js"></script>
+</body>
+</html>

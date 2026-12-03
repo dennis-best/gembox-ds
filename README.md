@@ -27,8 +27,10 @@ Gembox is currently documented in Notion and Figma. This project replaces that s
 
 ## Status
 
-Early stage. Project scaffolding and mission only; no site yet.
+Early stage. A password-gated placeholder page is live; the documentation site itself is not built yet.
 
 ## Hosting
 
-Published via GitHub Pages.
+Published via GitHub Pages (Settings → Pages → Source: GitHub Actions) at https://dennis-best.github.io/gembox-ds/.
+
+The site is gated by a lightweight client-side password page (`gate.js`), ported from the Forage landing page projects. It is not real security; it keeps the site out of casual view and search results. The site uses its own design system: styles come from `config/gembox-tokens.css` (Gembox tokens exported from Figma).
